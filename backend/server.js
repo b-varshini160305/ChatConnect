@@ -130,6 +130,8 @@ app.use((req,res)=>{
         error:"Route not found"
     });
 });
-app.listen(5000,()=>{
-    console.log("Server is running on the port 5000");
+const PORT = process.env.PORT || 5000;
+
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
 });
